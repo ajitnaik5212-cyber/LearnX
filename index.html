@@ -1,0 +1,224 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LearnX | Learn Without Limits</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #FFF9E9;
+      color: #44351F;
+    }
+
+    header {
+      background: #FFFDF5;
+      padding: 20px 7%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 3px 15px #44351F10;
+    }
+
+    .logo {
+      font-size: 30px;
+      font-weight: bold;
+    }
+
+    .logo span { color: #D49B12; }
+
+    nav a {
+      color: #44351F;
+      text-decoration: none;
+      margin-left: 20px;
+      font-weight: 600;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, #FFF0BF, #FFE49A);
+      text-align: center;
+      padding: 90px 20px;
+    }
+
+    .hero h1 {
+      font-size: clamp(36px, 6vw, 58px);
+      margin-bottom: 18px;
+      color: #44351F;
+    }
+
+    .hero h1 span { color: #B77B00; }
+
+    .hero p {
+      color: #74603C;
+      font-size: 17px;
+      margin-bottom: 30px;
+      line-height: 1.7;
+    }
+
+    .btn {
+      display: inline-block;
+      background: #F4C542;
+      color: #44351F;
+      padding: 14px 25px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: bold;
+      box-shadow: 0 5px 12px #B77B0025;
+    }
+
+    .btn:hover {
+      background: #E8B72E;
+    }
+
+    .section {
+      padding: 60px 7%;
+      text-align: center;
+    }
+
+    .section h2 {
+      font-size: 32px;
+      margin-bottom: 12px;
+    }
+
+    .section > p {
+      color: #806D4D;
+      line-height: 1.7;
+    }
+
+    .classes {
+      display: grid;
+      grid-template-columns:
+        repeat(auto-fit, minmax(190px, 1fr));
+      gap: 22px;
+      margin-top: 35px;
+    }
+
+    .class-card {
+      background: #FFFFFF;
+      padding: 32px 20px;
+      border-radius: 18px;
+      border: 1px solid #F3E6C5;
+      box-shadow: 0 5px 20px #806D4D12;
+      transition: transform 0.2s;
+    }
+
+    .class-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .class-card h3 {
+      font-size: 26px;
+      margin-bottom: 12px;
+    }
+
+    .class-card p {
+      color: #806D4D;
+      margin-bottom: 20px;
+    }
+
+    .class-card a {
+      display: inline-block;
+      color: #765000;
+      background: #FFF0BF;
+      padding: 10px 18px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .about {
+      background: #FFF0BF;
+    }
+
+    footer {
+      background: #44351F;
+      color: #FFF9E9;
+      text-align: center;
+      padding: 28px 15px;
+    }
+
+    @media (max-width: 600px) {
+      header { padding: 18px 5%; }
+      nav a { margin-left: 10px; font-size: 13px; }
+      .hero { padding: 65px 18px; }
+      .section { padding: 45px 5%; }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="logo">Learn<span>X</span></div>
+    <nav>
+      <a href="#classes">Classes</a>
+      <a href="#about">About</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Learn Without <span>Limits.</span></h1>
+    <p>
+      Explore. Understand. Practice. Achieve.<br>
+      Your journey towards knowledge starts here.
+    </p>
+    <a class="btn" href="#classes">Explore Classes →</a>
+  </section>
+
+  <section class="section" id="classes">
+    <h2>Explore Your Classes</h2>
+    <p>Choose your class and start learning today.</p>
+
+    <div class="classes">
+
+      <div class="class-card">
+        <h3>Class 9</h3>
+        <p>Build your foundation.</p>
+        <a href="#about">Explore →</a>
+      </div>
+
+      <div class="class-card">
+        <h3>Class 10</h3>
+        <p>Prepare for your boards.</p>
+        <a href="#about">Explore →</a>
+      </div>
+
+      <div class="class-card">
+        <h3>Class 11</h3>
+        <p>Discover new concepts.</p>
+        <a href="#about">Explore →</a>
+      </div>
+
+      <div class="class-card">
+        <h3>Class 12</h3>
+        <p>Prepare for your future.</p>
+        <a href="#about">Explore →</a>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="section about" id="about">
+    <h2>About LearnX</h2>
+    <p>
+      LearnX is a learning platform designed to make
+      education simple, accessible and enjoyable.
+    </p>
+  </section>
+
+  <footer>
+    <p>© 2026 LearnX. Learn Without Limits.</p>
+  </footer>
+
+</body>
+</html>
